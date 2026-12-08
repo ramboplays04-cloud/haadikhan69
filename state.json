@@ -2,6 +2,18 @@
  "fb_conn": "e3b0c44298fc1c14",
  "log": [
   {
+   "t": "2026-12-09 04:20",
+   "l": "error",
+   "a": "",
+   "m": "Facebook is not connected yet (see the Pages tab in the app)"
+  },
+  {
+   "t": "2026-12-09 04:20",
+   "l": "error",
+   "a": "",
+   "m": "tool did not run for 11.6 hours"
+  },
+  {
    "t": "2026-12-08 16:44",
    "l": "error",
    "a": "",
@@ -860,6 +872,6 @@
    "m": "Facebook is not connected yet (see the Pages tab in the app)"
   }
  ],
- "last_run": "2026-12-08 16:44",
+ "last_run": "2026-12-09 04:20",
  "last_action": "auto"
 }
